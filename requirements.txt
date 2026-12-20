@@ -1,0 +1,9 @@
+# 私募探龙一号筛选系统 · 依赖
+# 核心筛选/服务端：纯 Python 标准库，零第三方依赖，Python 3.9+ 即可运行
+# 数据行情由本机 westock 命令行工具提供（~/.local/bin/westock），非 pip 包
+
+# 说明：
+#   - 问财 API 通过标准库 urllib 调用，无需 requests
+#   - 前端为原生 HTML/JS，无需构建工具
+#   - 若需本地调试报告可视化，仅需浏览器打开 output/*.html
+python>=3.9

@@ -1,0 +1,51 @@
+# 虚拟环境
+venv/
+.venv/
+env/
+ENV/
+
+# 生成物 / 缓存
+output/
+reports/
+cache/*
+!cache/.keep
+__pycache__/
+*.pyc
+*.pyo
+
+# 备份文件
+*.bak
+*.bak.*
+*.bak2
+*.bak3
+*.bak4
+*.bak5
+~*
+
+# 运行时数据（含学员自选，绝不入库）
+watchlist.json
+watch_*.json
+stocks_cache.json
+
+# 日志
+*.log
+log.txt
+server.log
+cron.log
+guard.log
+
+# 部署包 / 密钥
+*.tar.gz
+*.zip
+.env
+*.env
+mirror.env
+iwencai_key
+*.pem
+*.key
+
+# 编辑器 / 系统
+.DS_Store
+._*
+.idea/
+.vscode/
